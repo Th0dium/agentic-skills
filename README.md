@@ -59,3 +59,7 @@ Built on, and grateful to:
 - OpenAI: [`skill-creator`](https://github.com/openai/skills/tree/main/skills/.system/skill-creator)
 
 For *testing* a skill, use Anthropic's `skill-creator`; this one defers to it.
+
+## License
+
+MIT. Quoted sources keep their own licenses; see [FOUNDATIONS.md](FOUNDATIONS.md).
