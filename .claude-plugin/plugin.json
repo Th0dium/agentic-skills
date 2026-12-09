@@ -1,0 +1,6 @@
+{
+  "name": "writing-instructions",
+  "version": "0.1.0",
+  "description": "How to write and edit instructions for AI agents (prompts, CLAUDE.md, skills, briefs), built on Anthropic's, OpenAI's and obra's published guidance.",
+  "author": { "name": "Th0dium" }
+}
