@@ -1,10 +1,10 @@
 {
-  "name": "writing-instructions",
+  "name": "agentic-skills",
   "owner": { "name": "Th0dium" },
   "plugins": [
     {
       "name": "writing-instructions",
-      "source": "./",
+      "source": "./writing-instructions",
       "description": "How to write and edit instructions for AI agents."
     }
   ]
